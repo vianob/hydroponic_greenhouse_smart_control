@@ -11,6 +11,16 @@ class Sensor:
         self.alerta_baja = alerta_baja
         self.alerta_alta = alerta_alta
 
+    def __str__(self):
+        # Representación amigable para mostrar al usuario
+        return f"{self.tipo.capitalize()}: {self.valor}{self.unidad}"
+
+    def __repr__(self):
+        # Representación técnica para debugging o logs
+        return (f"Sensor(tipo='{self.tipo}', unidad='{self.unidad}', "
+                f"valor={self.valor}, rango=({self.minimo}-{self.maximo}), "
+                f"alertas=({self.alerta_baja}-{self.alerta_alta}))")
+    
     def leer_valor(self):
         print(f"{self.tipo.capitalize()} actual: {self.valor}{self.unidad}")
 
@@ -63,3 +73,6 @@ if __name__ == "__main__":
 
     inv.leer_todos()
     inv.lecturas_automaticas(n=3)
+
+print(sensor_temp)        # Usa __str__
+print(repr(sensor_temp))  # Usa __repr__
