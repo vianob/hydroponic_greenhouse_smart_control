@@ -1,4 +1,6 @@
 # hydroponic_greenhouse_smart_control
+## Class Diagram
+![UML Diagram](docs/diagrama_clases_uml.png)
 
 This project is a simple Python-based system for controlling and monitoring a hydroponic greenhouse.
 It helps farmers track humidity and temperature data to maintain optimal growing conditions.
