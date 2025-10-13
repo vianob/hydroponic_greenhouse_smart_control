@@ -1,5 +1,6 @@
-from models.sensor_temperatura import SensorTemperatura
-from models.sensor_humedad import SensorHumedad
+from .models.sensor_temperatura import SensorTemperatura
+from .models.sensor_humedad import SensorHumedad
+
 
 class Invernadero:
     def __init__(self, sensores=None):
