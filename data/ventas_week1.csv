@@ -1,0 +1,11 @@
+id_venta,producto,cantidad,precio_unitario,fecha
+1,Sensor de humedad,3,2714.13,2025-10-02
+2,Fertilizante,1,3721.58,2025-10-03
+3,Fertilizante,5,6053.23,2025-10-04
+4,Bomba de agua,3,5263.48,2025-10-05
+5,Fertilizante,5,3708.04,2025-10-06
+6,Bomba de agua,2,6087.63,2025-10-07
+7,Controlador,4,7004.36,2025-10-08
+8,Sensor de humedad,1,4774.23,2025-10-09
+9,Fertilizante,4,7689.16,2025-10-10
+10,Sensor de humedad,1,2772.9,2025-10-11
