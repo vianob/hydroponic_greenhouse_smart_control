@@ -7,3 +7,5 @@ It helps farmers track humidity and temperature data to maintain optimal growing
 
 The app focuses on data visualization, real-time alerts, and automation,
 and it’s useful because it saves time, energy, labor, and water.
+
+![Diagrama de componentes](./docs/diagrama_componentes.png)
